@@ -1,0 +1,11 @@
+{
+  "name": "Universal Travel Translator",
+  "short_name": "Travel Talk",
+  "description": "Offline travel phrasebook and cultural communication helper.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1320",
+  "theme_color": "#0b1320",
+  "icons": []
+}
