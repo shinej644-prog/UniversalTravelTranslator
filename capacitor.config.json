@@ -1,0 +1,6 @@
+{
+  "appId": "com.samirali.universaltraveltranslator",
+  "appName": "Universal Travel Translator",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
